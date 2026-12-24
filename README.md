@@ -1,6 +1,6 @@
 # 🍔 Uber Eats – Data-Driven Market Expansion & Profitability Analysis
 
-**An End-to-End Data Analytics Project using Excel, SQL, Python and Power BI**
+**An End-to-End Data Analytics Project using Excel, Python and Power BI**
 
 ---
 
