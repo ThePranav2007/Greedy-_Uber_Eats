@@ -1,0 +1,6 @@
+Discount_Category,Total_Orders,Average_Discount,Average_Order_Value,Average_Profit,Total_Estimated_Profit,Average_Profit_Margin
+No Discount,39260,0.0,562.18,126.49,4966058.12,20.75
+Rs 1-25,0,,,,0.0,
+Rs 26-50,15105,48.69,463.15,86.85,1311918.19,14.44
+Rs 51-100,29848,80.19,455.04,76.59,2286062.34,13.14
+Above Rs 100,7763,140.24,597.46,103.44,803006.52,15.3
